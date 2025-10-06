@@ -5,5 +5,6 @@ produtos = ["Caneta", "Caderno", "Lápis"]
 
 for lista in produtos:
     print(lista)
+    # MOSTRA PRODUTOS
 
 
